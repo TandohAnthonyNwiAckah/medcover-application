@@ -4,6 +4,11 @@ Available for MacBook and Windows Users
 
 MedCover’s Desktop Application is a cross-platform healthcare management solution designed to simplify and enhance the healthcare insurance experience—for both users and administrators. Whether you're processing claims or supporting policyholders, MedCover bridges the gap between healthcare and insurance with ease.
 
+## 📦 Latest Release
+
+[🔗 **Download MedCover Desktop**](https://github.com/TandohAnthonyNwiAckah/medcover-application/releases)  
+Stay up-to-date with the latest features and improvements.
+
 ## 🔐 Login Page
 
 | LOGIN PAGE PREVIEW               |
